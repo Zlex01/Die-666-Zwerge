@@ -5,7 +5,7 @@ import './style.css';
 
 // SPIELEINSTELLUNGEN
 const TOTAL_GNOMES = 666;
-const MAX_ACTIVE = 8;
+const MAX_ACTIVE = 5;
 const SPAWN_INTERVAL = 3;
 const ATTACK_SPEED = 0.4;
 
