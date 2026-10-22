@@ -130,19 +130,6 @@ Die Kombination aus WebXR, Three.js und Web Audio ermöglicht die Entwicklung in
 
 Die eingeschränkte Browser- und Gerätekompatibilität ist eine wesentliche Grenze beim Einsatz von WebXR für öffentlich zugängliche Webanwendungen.
 
-## Sinnvolle Einsatzmöglichkeiten
-
-Die verwendeten Technologien eignen sich nicht nur für Spiele, sondern auch für andere interaktive Anwendungen.
-
-Mögliche Einsatzbereiche sind:
-
-- **Produktvisualisierung:** Virtuelle Produkte in der realen Umgebung betrachten
-- **Bildung:** Interaktive 3D-Lerninhalte räumlich darstellen
-- **Technische Visualisierung:** Maschinen und technische Modelle als AR-Objekte präsentieren
-- **Unterhaltung:** Browserbasierte AR-Spiele ohne Installation einer nativen Anwendung
-
-*Die 666 Zwerge* demonstriert anhand eines Spiels, wie sich WebXR, 3D-Rendering, räumliche Interaktion und synthetische Audioeffekte zu einer interaktiven Browseranwendung kombinieren lassen.
-
 ## Projektkontext
 
 **Modul:** Advanced Web Development  
