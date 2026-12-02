@@ -98,7 +98,15 @@ light.position.set(2, 5, 3);
 scene.add(light);
 
 // MATERIALIEN
-const red = new THREE.MeshStandardMaterial({ color: 0x990000 });
+const HAT_COLORS = [
+  0x990000,
+  0x2f80ed,
+  0x27ae60,
+  0xf2c94c,
+  0x9b51e0,
+  0xf2994a
+];
+
 const black = new THREE.MeshStandardMaterial({ color: 0x171717 });
 const skin = new THREE.MeshStandardMaterial({ color: 0x9b6660 });
 const beard = new THREE.MeshStandardMaterial({ color: 0x555555 });
@@ -120,7 +128,15 @@ function part(group, geometry, material, x, y, z) {
 function createGnome() {
   const group = new THREE.Group();
   group.scale.setScalar(0.75);
-  
+
+  const hatColor = HAT_COLORS[
+    Math.floor(Math.random() * HAT_COLORS.length)
+  ];
+  const hatMaterial = new THREE.MeshStandardMaterial({
+    color: hatColor
+  });
+  group.userData.hatColor = hatColor;
+  group.userData.hatMaterial = hatMaterial;
 
   part(group, new THREE.CylinderGeometry(.18, .23, .45, 10),
     black, 0, 0, 0);
@@ -129,7 +145,7 @@ function createGnome() {
     skin, 0, .34, 0);
 
   part(group, new THREE.ConeGeometry(.23, .5, 12),
-    red, 0, .73, 0);
+    hatMaterial, 0, .73, 0);
 
   // Bart: Spitze zeigt nach unten
 
